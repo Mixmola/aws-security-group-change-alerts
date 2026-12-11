@@ -52,6 +52,8 @@ Before creating the alert, I checked the SNS Topics and EventBridge Rules lists.
 
 ![No existing alerts](screenshots/01-no-existing-alerts.png)
 
+![No existing alerts](screenshots/01-no-existing-alerts-2.png)
+
 ### 2. SNS Topic and Email Subscription
 
 I created a Standard SNS topic named `sg-change-alerts` and subscribed my email address.
@@ -65,6 +67,8 @@ I confirmed the subscription through the confirmation email. I left topic encryp
 **Email Subscription Confirmed**
 
 ![Subscription confirmed](screenshots/03-subscription-confirmed.png)
+
+![Subscription confirmed](screenshots/03-subscription-confirmed-2.png)
 
 ### 3. EventBridge Rule Configuration
 
@@ -106,6 +110,8 @@ I created a trail named `sg-alert-trail` and configured it to record management 
 For this project, I did not enable data events, CloudTrail Insights, or a customer-managed KMS key.
 
 ![CloudTrail trail](screenshots/06-cloudtrail-trail.png)
+
+![CloudTrail trail](screenshots/06-cloudtrail-trail-2.png)
 
 ### 5. Testing the Alert
 
